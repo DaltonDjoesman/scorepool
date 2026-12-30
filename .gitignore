@@ -82,3 +82,13 @@ docs/worldcup-pool-tracker-app.json
 
 # Local OpenSpec workflow (not published)
 openspec/
+
+# Secrets and generated local files
+node_modules/
+dist/
+.cache/
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+credentials.json
